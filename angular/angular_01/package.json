@@ -1,0 +1,28 @@
+{
+  "name": "avatar-angular-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "ng serve --port 4004",
+    "build": "ng build"
+  },
+  "dependencies": {
+    "@angular/core": "^17.0.0",
+    "@angular/common": "^17.0.0",
+    "@angular/compiler": "^17.0.0",
+    "@angular/platform-browser": "^17.0.0",
+    "@angular/platform-browser-dynamic": "^17.0.0",
+    "rxjs": "~7.8.0",
+    "zone.js": "~0.14.0",
+    "tslib": "^2.6.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@talkyheadsai/talky-heads-sdk": "^1.0.23"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^17.0.0",
+    "@angular/cli": "^17.0.0",
+    "@angular/compiler-cli": "^17.0.0",
+    "typescript": "~5.2.0"
+  }
+}

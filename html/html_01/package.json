@@ -1,0 +1,17 @@
+{
+  "name": "html-avatar-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "preview": "vite preview --port 4006"
+  },
+  "dependencies": {
+    "@talkyheadsai/talky-heads-sdk": "^1.0.23",
+    "@vitejs/plugin-react": "^4.7.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "vite": "^5.4.21"
+  }
+}

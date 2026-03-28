@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "avatar-mobile-app",
+    "slug": "avatar-mobile-app",
+    "version": "1.0.0",
+    "scheme": "avatar-mobile-app",
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": ["expo-router"]
+  }
+}

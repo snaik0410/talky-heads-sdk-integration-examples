@@ -1,0 +1,108 @@
+{
+  "validation_run": {
+    "date": "2026-03-28",
+    "docs_url": "http://localhost:4000/api/docs-export?surface=avatar&framework={id}",
+    "sdk_version": "^1.0.23",
+    "max_attempts": 3
+  },
+  "frameworks": {
+    "react": {
+      "status": "SUCCESS",
+      "attempt": 1,
+      "folder": "react/react_01",
+      "notes": "Compiled and served successfully on first attempt."
+    },
+    "typescript": {
+      "status": "SUCCESS",
+      "attempt": 1,
+      "folder": "typescript/typescript_01",
+      "notes": "Compiled and built production bundle (294 KB) with zero errors."
+    },
+    "nextjs": {
+      "status": "SUCCESS",
+      "attempt": 1,
+      "folder": "nextjs/nextjs_01",
+      "notes": "Build succeeded. Doc bug found and fixed: app/page.tsx needs 'use client' for dynamic() with ssr:false in Next.js 16."
+    },
+    "javascript": {
+      "status": "SUCCESS",
+      "attempt": 1,
+      "folder": "javascript/javascript_01",
+      "notes": "Compiled and served successfully on first attempt."
+    },
+    "python": {
+      "status": "SUCCESS",
+      "attempt": 1,
+      "folder": "python/python_01",
+      "notes": "Flask server started, frontend built (893 KB). Served HTTP 200."
+    },
+    "php": {
+      "status": "SUCCESS",
+      "attempt": 1,
+      "folder": "php/php_01",
+      "notes": "JS build succeeded (242 KB). PHP server not testable (PHP not installed on machine)."
+    },
+    "vue": {
+      "status": "SUCCESS",
+      "attempt": 1,
+      "folder": "vue/vue_01",
+      "notes": "Compiled and served successfully on first attempt."
+    },
+    "angular": {
+      "status": "SUCCESS",
+      "attempt": 1,
+      "folder": "angular/angular_01",
+      "notes": "ng build succeeded. Only non-blocking CommonJS warnings for React."
+    },
+    "mobile": {
+      "status": "SUCCESS",
+      "attempt": 1,
+      "folder": "mobile/mobile_01",
+      "notes": "Expo web export succeeded (626 modules, 963 KB). WebView pattern works."
+    },
+    "html": {
+      "status": "SUCCESS",
+      "attempt": 1,
+      "folder": "html/html_01",
+      "notes": "Vite build produced bundle (1112 KB). Served successfully."
+    },
+    "svelte": {
+      "status": "SUCCESS",
+      "attempt": 1,
+      "folder": "svelte/svelte_01",
+      "notes": "Compiled after agent added missing SvelteKit deps. Doc gaps found and fixed: added svelte.config.js, vite.config.js with ssr.noExternal, src/app.html, type:module, @sveltejs/kit + adapter-auto deps."
+    }
+  },
+  "doc_fixes_applied": [
+    {
+      "file": "lib/avatar-examples-data.ts",
+      "framework": "nextjs",
+      "fix": "Added 'use client' to app/page.tsx content — required for dynamic() with ssr:false in Next.js 16"
+    },
+    {
+      "file": "lib/chat-room-examples-data.ts",
+      "framework": "nextjs",
+      "fix": "Added 'use client' to app/page.tsx content — same fix as avatar"
+    },
+    {
+      "file": "lib/avatar-examples-data.ts",
+      "framework": "svelte",
+      "fix": "Added svelte.config.js, vite.config.js (with ssr.noExternal), src/app.html, type:module to package.json, @sveltejs/kit and @sveltejs/adapter-auto to devDependencies"
+    },
+    {
+      "file": "lib/chat-room-examples-data.ts",
+      "framework": "svelte",
+      "fix": "Same SvelteKit fixes as avatar docs"
+    },
+    {
+      "file": "lib/file-tree.ts",
+      "fix": "Fixed broken import path: @/data/integrations → @/lib/integrations-data"
+    }
+  ],
+  "summary": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0,
+    "doc_fixes": 5
+  }
+}

@@ -1,89 +1,28 @@
-# Talky Heads SDK Integration Explorer
+# Talky Heads SDK Integration Documentation Validation
 
-A polished, single-page developer documentation and integration playground for `talky-heads-sdk`.
+This directory contains sample applications built by an AI agent using **only** the
+integration documentation served at `http://localhost:4000/docs/integration-examples/avatar`.
 
-The app helps developers:
+## Purpose
 
-- choose one integration target at a time
-- inspect a realistic file tree for that stack
-- click into implementation files
-- review concise production-style code changes
-- preview a premium avatar/chat integration experience
+Validate that the integration docs are complete and accurate enough for a developer
+(or AI agent with no prior context) to build a working avatar integration from scratch.
 
-## Stack
+## Structure
 
-- `Next.js`
-- `React`
-- `TypeScript`
-- `Tailwind CSS`
-- `lucide-react`
-
-## Supported Integration Targets
-
-The explorer ships with seed data for 10 integration paths:
-
-- React
-- TypeScript
-- Next.js
-- JavaScript
-- Python
-- PHP
-- Vue
-- Angular
-- Mobile Application
-- HTML
-
-Only one framework is active at a time, and switching frameworks updates:
-
-- file tree
-- selected file content
-- setup instructions
-- preview panel
-
-## Run Locally
-
-```bash
-npm install
-npm run dev
+```
+<framework>/
+  <framework>_01/   # first attempt
+  <framework>_02/   # second attempt (if first failed — docs were updated)
+  <framework>_03/   # third attempt (if second failed)
 ```
 
-Then open [http://localhost:3000](http://localhost:3000).
+## How to re-run
 
-## Production Checks
+1. Start the docs site: `cd v0-talky-heads-landing-page && npx next dev -p 4000`
+2. Run the test script: `bash run-validation.sh`
+3. Check `results.json` for pass/fail per framework.
 
-```bash
-npm run lint
-npm run build
-```
+## Results
 
-## Project Structure
-
-```text
-src/
-  app/
-    globals.css
-    layout.tsx
-    page.tsx
-  components/
-    code-display-panel.tsx
-    file-tree-panel.tsx
-    framework-selector.tsx
-    integration-workbench.tsx
-    preview-panel.tsx
-  data/
-    integrations.ts
-  lib/
-    file-tree.ts
-```
-
-## Architecture Notes
-
-- All framework examples live in `src/data/integrations.ts`.
-- The UI is data-driven rather than framework-page-specific.
-- The file tree is generated dynamically from each target's file paths.
-- Highlighted code changes are derived from important integration terms in each file definition.
-- The preview panel is simulated but intentionally styled to feel product-ready.
-
-## Product Intent
-
-This project is designed to feel closer to a premium component explorer than a static docs page. The layout keeps the file explorer, code walkthrough, and preview visible together so developers can understand both implementation and outcome quickly.
+See `results.json` for the latest validation run.

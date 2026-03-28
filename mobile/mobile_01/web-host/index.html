@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avatar Host</title>
+</head>
+<body>
+  <div id="avatar-host"></div>
+  <script type="module" src="/avatar-widget.js"></script>
+  <script>
+    // Listen for postMessage commands from React Native
+    window.addEventListener("message", (event) => {
+      try {
+        const data = JSON.parse(event.data);
+        if (data.type === "speak" && window.__avatarSpeak) {
+          window.__avatarSpeak(data.text);
+        }
+      } catch {}
+    });
+  </script>
+</body>
+</html>

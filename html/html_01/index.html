@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avatar — Static HTML</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; }
+      #avatar-host { margin: 2rem 0; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <h1>My Static Website</h1>
+    <p>The talking avatar appears below.</p>
+
+    <div
+      id="avatar-host"
+      data-avatar-id="Barbara"
+      data-encryption-key=""
+      data-proxy-url="/api"
+    ></div>
+
+    <script type="module" src="/dist/avatar-widget.js"></script>
+  </body>
+</html>
